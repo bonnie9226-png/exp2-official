@@ -1,0 +1,9 @@
+const urls = [
+    'https://www.surveycake.com/s/1B12w',
+    'https://www.surveycake.com/s/K2LZk',
+    'https://www.surveycake.com/s/YNY8z',
+    'https://www.surveycake.com/s/b7zy1'];
+// 隨機選擇一個版本
+const randomIndex = Math.floor(Math.random() * urls.length);
+// 自動跳轉至問卷
+window.location.replace(urls[randomIndex]);
